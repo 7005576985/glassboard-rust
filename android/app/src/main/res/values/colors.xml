@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_backdrop_top">#5915294D</color>
+    <color name="glass_backdrop_bottom">#8F0B1933</color>
+    <color name="glass_rim">#42FFFFFF</color>
+    <color name="glass_accent">#FF73A3FF</color>
+    <color name="glass_text_primary">#FFFFFFFF</color>
+    <color name="glass_text_secondary">#C4FFFFFF</color>
+</resources>
